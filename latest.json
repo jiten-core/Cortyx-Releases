@@ -1,0 +1,17 @@
+{
+  "versionName": "2.5.0",
+  "versionCode": 26,
+  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/v2.5.0/Cortyx-v2.5.0.apk",
+  "sha256": "1d86a34bfa611ef1e1563e24404263e5d5aa79524f911ad7697e7a494adbc680",
+  "sizeBytes": 81415743,
+  "minAndroidSdk": 26,
+  "mandatory": false,
+  "publishedAt": "2026-12-11T15:10:00Z",
+  "releaseNotes": [
+    "Fixed Android 13+ \"This service is malfunctioning.\" across Samsung OneUI, OnePlus/OPPO/realme, Xiaomi/MIUI, Vivo & Stock Android (worker-thread offload, safe node recycling, silent Shield Keepalive, TYPE_ACCESSIBILITY_OVERLAY overlays).",
+    "Added Universal OEM Shield Rescue assistant detecting your device OEM with direct Restricted Settings, Battery, Auto-Start & Pop-up repair shortcuts.",
+    "Upgraded the Floating Shorts/Reels Counter with circular progress ring, watch duration timer, spring edge snap & expandable Quick Card (Lock Reels now, Re-roast, Open Stats, S/L size, Snooze 15m/1h/Today).",
+    "Added BrainPal-inspired \"Your Day\" 24h focus timeline bar & cleaner Obsidian cards.",
+    "Added direct SHA-256 verified In-App OTA Updater powered by jiten-core/Cortyx-Releases."
+  ]
+}
