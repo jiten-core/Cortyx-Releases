@@ -1,9 +1,15 @@
-# Cortyx Releases
+# Cortyx App Releases
 
-Public APK distribution & OTA update feed for **Cortyx** (Android 8.0+ / API 26+).
+Official public release channel for installing and updating **Cortyx** on Android (Android 8.0+ / API 26+).
 
-- **Latest Release:** [`v2.5.0`](https://github.com/jiten-core/Cortyx-Releases/releases/latest)
-- **Direct APK Download:** [`Cortyx-v2.5.0.apk`](https://github.com/jiten-core/Cortyx-Releases/releases/download/v2.5.0/Cortyx-v2.5.0.apk)
-- **SHA-256:** `1d86a34bfa611ef1e1563e24404263e5d5aa79524f911ad7697e7a494adbc680`
+> **Note:** Cortyx source code is maintained privately. This repository holds **zero source code** — only signed APK release binaries and [`latest.json`](https://raw.githubusercontent.com/jiten-core/Cortyx-Releases/main/latest.json) for in-app OTA updates. GitHub's automatic `Source code (zip)` archive on releases contains only this `README.md` and `latest.json`.
 
-Cortyx apps automatically check [`latest.json`](https://raw.githubusercontent.com/jiten-core/Cortyx-Releases/main/latest.json) inside **Settings → Updates** and verify the downloaded APK SHA-256 signature before installing.
+## Latest Download (`2.6.0`)
+- **Recommended (most Android phones — `arm64-v8a`, 27.8 MB):**
+  [`Cortyx-2.6.0-arm64.apk`](https://github.com/jiten-core/Cortyx-Releases/releases/download/2.6.0/Cortyx-2.6.0-arm64.apk)
+  `SHA-256: 91a9aec5dcfade20feae66b1ea8ff23300584e8c2980e3d3d15b5b6820e30f50`
+- **Universal APK (all CPU architectures, 77.6 MB):**
+  [`Cortyx-2.6.0-universal.apk`](https://github.com/jiten-core/Cortyx-Releases/releases/download/2.6.0/Cortyx-2.6.0-universal.apk)
+  `SHA-256: c92146da707339341bb85a0896ecf3611299f57c914c2b4d264acec44fe88401`
+
+Once installed, open **Cortyx → Settings → Check for Updates** anytime to verify and install new versions directly inside the app.
