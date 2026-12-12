@@ -1,25 +1,25 @@
 {
-  "versionName": "2.7.0",
-  "versionCode": 28,
-  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.7.0/Cortyx-2.7.0-universal.apk",
-  "sha256": "a9596674db24f2e4a01ce6e8e0693b2c0f57627f93ea71a19e1c4eb4cafe112a",
-  "sizeBytes": 81415827,
+  "versionName": "2.8.0",
+  "versionCode": 29,
+  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.8.0/Cortyx-2.8.0-universal.apk",
+  "sha256": "a658d9df2130e2b0c8bec62d77509213d800d39181f52f49c5c36b858df673fd",
+  "sizeBytes": 82094051,
   "abiUrls": {
-    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.7.0/Cortyx-2.7.0-arm64.apk"
+    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.8.0/Cortyx-2.8.0-arm64.apk"
   },
   "abiSha256": {
-    "arm64-v8a": "f331aaf1c5369740dbe18abf8af35fdbcc8aa67266345028c79c76e463a7a7b3"
+    "arm64-v8a": "140f8ff60e7268e5147dfce21ee35b680ea0691355b55306e24376d333852a45"
   },
   "abiSizes": {
-    "arm64-v8a": 29200508
+    "arm64-v8a": 29845964
   },
   "minAndroidSdk": 26,
   "mandatory": false,
-  "publishedAt": "2026-12-12T03:36:00Z",
+  "publishedAt": "2026-12-12T06:51:00Z",
   "releaseNotes": [
-    "Zero-lag instant kick-back returns you straight to Home or your main feed before the Shield ever appears.",
-    "Deferred Shield backup activates only if an app or Shorts player stays open after the immediate kick-back.",
-    "Added an optional \"Instant kick-back (before Shield)\" toggle inside Block Settings if you ever want Shield-first mode.",
-    "Delivered as a light 27.8 MB arm64 build (~77.6 MB universal) verified with SHA-256."
+    "Accurate Screen Time rebuilt to match Android Digital Wellbeing across cross-midnight sessions, screen locks, multi-activity apps, and offline daily history.",
+    "Daily Phone Unlocks tracked in real time and backfilled across Home, Screen Time, and home-screen widgets.",
+    "Added a 6-widget Home-Screen Suite inspired by Regain & Brain Pal: Screen Time Donut (4x2), Shorts & Reels Buddy (2x2 with 1-tap Lock toggle), Focus Goal Ring (2x2), Streak & Unlocks (4x1), Daily Overview (3x2), and Quick Action Bar (4x1).",
+    "Added a Screen Time Day < > stepper, an interactive Home Screen Widgets gallery, and verified 28.5 MB arm64 / 78.3 MB universal SHA-256 downloads."
   ]
 }
