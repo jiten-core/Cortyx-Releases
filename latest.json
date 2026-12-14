@@ -1,25 +1,25 @@
 {
-  "versionName": "2.8.0",
-  "versionCode": 29,
-  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.8.0/Cortyx-2.8.0-universal.apk",
-  "sha256": "a658d9df2130e2b0c8bec62d77509213d800d39181f52f49c5c36b858df673fd",
-  "sizeBytes": 82094051,
+  "versionName": "2.9.0",
+  "versionCode": 30,
+  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.9.0/Cortyx-2.9.0-universal.apk",
+  "sha256": "d79c48cf56aa10b8ebbc8805401e28f29d0b721ecc6d80c1652b311b0117c9ee",
+  "sizeBytes": 81596927,
   "abiUrls": {
-    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.8.0/Cortyx-2.8.0-arm64.apk"
+    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.9.0/Cortyx-2.9.0-arm64.apk"
   },
   "abiSha256": {
-    "arm64-v8a": "140f8ff60e7268e5147dfce21ee35b680ea0691355b55306e24376d333852a45"
+    "arm64-v8a": "d0b23ea27d40acaf0fe0744261e8762ccb61ab9842546a0c325987806ddf3707"
   },
   "abiSizes": {
-    "arm64-v8a": 29845964
+    "arm64-v8a": 29356184
   },
   "minAndroidSdk": 26,
   "mandatory": false,
-  "publishedAt": "2026-12-12T06:51:00Z",
+  "publishedAt": "2026-12-14T18:40:00Z",
   "releaseNotes": [
-    "Accurate Screen Time rebuilt to match Android Digital Wellbeing across cross-midnight sessions, screen locks, multi-activity apps, and offline daily history.",
-    "Daily Phone Unlocks tracked in real time and backfilled across Home, Screen Time, and home-screen widgets.",
-    "Added a 6-widget Home-Screen Suite inspired by Regain & Brain Pal: Screen Time Donut (4x2), Shorts & Reels Buddy (2x2 with 1-tap Lock toggle), Focus Goal Ring (2x2), Streak & Unlocks (4x1), Daily Overview (3x2), and Quick Action Bar (4x1).",
-    "Added a Screen Time Day < > stepper, an interactive Home Screen Widgets gallery, and verified 28.5 MB arm64 / 78.3 MB universal SHA-256 downloads."
+    "Streamlined primary navigation to 4 focused tabs (Home, Notes, Study, Focus) and integrated Knowledge Graph directly into Notes with a List / Graph switcher.",
+    "Wired Low-energy mode in Settings to globally reduce animations and transitions across tabs, cards, and Home focus ring.",
+    "Added due-task quick-complete checkboxes and cleaner spacing to the Home Today section, plus contextual filter recovery in Notes.",
+    "Polished the Focus Result summary screen, highlighted selected node connections in the Knowledge Graph, and verified 28.0 MB arm64 / 77.8 MB universal SHA-256 downloads."
   ]
 }
