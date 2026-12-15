@@ -15,7 +15,7 @@
   },
   "minAndroidSdk": 26,
   "mandatory": false,
-  "publishedAt": "2026-12-15T16:54:49Z",
+  "publishedAt": "2026-12-15T17:02:41Z",
   "releaseNotes": [
     "Added a top-right Quick Bug button on Home so reporting an issue takes 2 taps instead of hunting through Settings.",
     "Added 1-tap 'False Block? 👎' actions on the Shield overlay, Mindful Pause card, Floating Counter Quick Card, and a 9s auto-expiring toast on instant Shorts/Reels/Site bounces — silently logging CTX-XXXX diagnostics and granting an instant 2-minute bypass.",
