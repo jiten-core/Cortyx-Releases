@@ -1,26 +1,25 @@
 {
-  "versionName": "2.10.0",
-  "versionCode": 32,
-  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.10.0/Cortyx-2.10.0-universal.apk",
-  "sha256": "4b1a26c6ba550bd63a567615eb3b7d8165e5a44fcd787614ae94c72fccf7e54a",
-  "sizeBytes": 82384631,
+  "versionName": "2.11.0",
+  "versionCode": 33,
+  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.11.0/Cortyx-2.11.0-universal.apk",
+  "sha256": "7b074106bc2f3393a148f877f490c60fa94d4ca92893e0ae168dbac6924288a7",
+  "sizeBytes": 82499659,
   "abiUrls": {
-    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.10.0/Cortyx-2.10.0-arm64.apk"
+    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.11.0/Cortyx-2.11.0-arm64.apk"
   },
   "abiSha256": {
-    "arm64-v8a": "c1a60090e3abd1a306f399d29a7a36cc753e2bae86dbbf405b50d26e7b74ff1c"
+    "arm64-v8a": "f4c34a12bf266898fd90f8e33d353796a0c93261adf6082ddebd12e103162d29"
   },
   "abiSizes": {
-    "arm64-v8a": 29295464
+    "arm64-v8a": 29361340
   },
   "minAndroidSdk": 26,
   "mandatory": false,
-  "publishedAt": "2026-12-15T15:59:23Z",
+  "publishedAt": "2026-12-15T16:54:49Z",
   "releaseNotes": [
-    "Eliminated false triggers on YouTube comments, hard Home feed scrolling, and the Account ('You') tab while keeping <2ms instant kick-back on real YT Shorts and IG Reels.",
-    "Fixed scheduled daily motivation nudges (e.g. 9:00 AM), Focus Schedules, tasks, habits, and exam alerts by registering Android notification receivers, resolving device local timezone, and supporting exact alarms.",
-    "Added periodic & launch OTA update push notifications plus a bold Home Update card and modal popup whenever a new SHA-256 verified release arrives.",
-    "Added Regain/Opal Mindful Pause (5s breathing check on apps), Strict Exit 10s cooldown friction, live Focus Score (0-100%), and a Today Hourly Screen Time Timeline.",
-    "Upgraded Note Editor toolbar (#tag, :: flashcard, {{}} cloze auto-synced to Recall on save), 1-tap Today's Daily Note, swipe-to-grade AnkiDroid gestures (<- Again / Good ->), and a clean Trackers & Tools Hub."
+    "Added a top-right Quick Bug button on Home so reporting an issue takes 2 taps instead of hunting through Settings.",
+    "Added 1-tap 'False Block? 👎' actions on the Shield overlay, Mindful Pause card, Floating Counter Quick Card, and a 9s auto-expiring toast on instant Shorts/Reels/Site bounces — silently logging CTX-XXXX diagnostics and granting an instant 2-minute bypass.",
+    "Upgraded 3x Shake-to-Complain into a fast Quick Feedback bottom sheet with 'What were you doing?' pills, one optional note field, auto-attached diagnostics, and an instant 'Report Saved · CTX-XXXX' receipt with 1-tap WhatsApp share.",
+    "Auto-syncs native False Block reports into Vault exports and surfaces recent CTX-XXXX Report IDs so every fix closes the loop."
   ]
 }
