@@ -1,24 +1,26 @@
 {
-  "versionName": "2.9.1",
-  "versionCode": 31,
-  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.9.1/Cortyx-2.9.1-universal.apk",
-  "sha256": "504c4274ec97d9bd586e126bc8d93ed77ca0bf7c3f0552e2c26feff6d28ae304",
-  "sizeBytes": 81613311,
+  "versionName": "2.10.0",
+  "versionCode": 32,
+  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.10.0/Cortyx-2.10.0-universal.apk",
+  "sha256": "4b1a26c6ba550bd63a567615eb3b7d8165e5a44fcd787614ae94c72fccf7e54a",
+  "sizeBytes": 82384631,
   "abiUrls": {
-    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.9.1/Cortyx-2.9.1-arm64.apk"
+    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.10.0/Cortyx-2.10.0-arm64.apk"
   },
   "abiSha256": {
-    "arm64-v8a": "9c5d69df4d32c2dc70000f75f36bb32454bebabd56ec9131de787c28ca6b9b8e"
+    "arm64-v8a": "c1a60090e3abd1a306f399d29a7a36cc753e2bae86dbbf405b50d26e7b74ff1c"
   },
   "abiSizes": {
-    "arm64-v8a": 29356184
+    "arm64-v8a": 29295464
   },
   "minAndroidSdk": 26,
   "mandatory": false,
-  "publishedAt": "2026-12-15T04:35:00Z",
+  "publishedAt": "2026-12-15T15:59:23Z",
   "releaseNotes": [
-    "Fixed uninstalled apps dropping out of today and past-day Screen Time totals; Cortyx now preserves usage and remembers app labels after uninstall.",
-    "Fixed transient system overlays (notification shade, volume panel, share sheets) terminating ongoing app sessions without re-resume.",
-    "Fixed multi-activity sub-window pauses closing the parent app session and clamped >6h segments instead of dropping them."
+    "Eliminated false triggers on YouTube comments, hard Home feed scrolling, and the Account ('You') tab while keeping <2ms instant kick-back on real YT Shorts and IG Reels.",
+    "Fixed scheduled daily motivation nudges (e.g. 9:00 AM), Focus Schedules, tasks, habits, and exam alerts by registering Android notification receivers, resolving device local timezone, and supporting exact alarms.",
+    "Added periodic & launch OTA update push notifications plus a bold Home Update card and modal popup whenever a new SHA-256 verified release arrives.",
+    "Added Regain/Opal Mindful Pause (5s breathing check on apps), Strict Exit 10s cooldown friction, live Focus Score (0-100%), and a Today Hourly Screen Time Timeline.",
+    "Upgraded Note Editor toolbar (#tag, :: flashcard, {{}} cloze auto-synced to Recall on save), 1-tap Today's Daily Note, swipe-to-grade AnkiDroid gestures (<- Again / Good ->), and a clean Trackers & Tools Hub."
   ]
 }
