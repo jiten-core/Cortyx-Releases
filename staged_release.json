@@ -1,5 +1,29 @@
 {
-  "pending": false,
-  "lastPublishedVersion": "2.12.1",
-  "lastPublishedAt": "2026-12-16T04:40:34Z"
+  "pending": true,
+  "publishAfter": "2026-12-16T08:16:00Z",
+  "manifest": {
+    "versionName": "2.13.0",
+    "versionCode": 36,
+    "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.13.0/Cortyx-2.13.0-universal.apk",
+    "sha256": "006a1274ef0a76a2b1884dadba409adb7d4e1b01395017e68dabe7d4845e24e9",
+    "sizeBytes": 82851389,
+    "abiUrls": {
+      "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.13.0/Cortyx-2.13.0-arm64.apk"
+    },
+    "abiSha256": {
+      "arm64-v8a": "919f4ce7cc3ee11d88fff7713c7140bcdbe25b1f0b00904285937abfede011d3"
+    },
+    "abiSizes": {
+      "arm64-v8a": 29565618
+    },
+    "minAndroidSdk": 26,
+    "mandatory": false,
+    "publishedAt": "",
+    "notifyAfter": "2026-12-16T08:25:00Z",
+    "releaseNotes": [
+      "Added a 2-level error-type chooser inside Feedback & Quick Feedback across Report an issue, Blocking & Focus, UI / UX polish, and Share an idea with dynamic error sub-chips, hints, and impact pills.",
+      "Added a full Report History (My Reports) tab with category filters, origin & delivery badges, and a Report Inspector to view saved diagnostics, attach/inspect gallery screenshots, copy IDs, delete, or resend on WhatsApp & Email.",
+      "Fixed direct WhatsApp/Email/Share feedback not saving CTX-XXXX bundles locally first, preserved original trigger provenance across resends, and added image/* gallery MIME support."
+    ]
+  }
 }
