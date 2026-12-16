@@ -1,26 +1,23 @@
 {
-  "versionName": "2.12.0",
-  "versionCode": 34,
-  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.12.0/Cortyx-2.12.0-universal.apk",
-  "sha256": "ed570039be7ca9bdde61708177938008212be79ac12cc588c7817257012090d9",
-  "sizeBytes": 82621361,
+  "versionName": "2.12.1",
+  "versionCode": 35,
+  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.12.1/Cortyx-2.12.1-universal.apk",
+  "sha256": "8612f92c3d268ea42560a10388c72f4c07b4aa8fbb535c2e046170de6d165618",
+  "sizeBytes": 82670513,
   "abiUrls": {
-    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.12.0/Cortyx-2.12.0-arm64.apk"
+    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.12.1/Cortyx-2.12.1-arm64.apk"
   },
   "abiSha256": {
-    "arm64-v8a": "b17445fb165c85c6489387906eb98d24cad388238e80833ad65f36bc868976d5"
+    "arm64-v8a": "c9907990869a63aae89cff36f0aaaf24701666c71e7b217cd8a1db50c110d2a1"
   },
   "abiSizes": {
-    "arm64-v8a": 29450274
+    "arm64-v8a": 29499426
   },
   "minAndroidSdk": 26,
   "mandatory": false,
-  "publishedAt": "2026-12-16T03:16:30Z",
+  "publishedAt": "2026-12-16T04:40:34Z",
   "releaseNotes": [
-    "Fixed the Screen Time gap vs Digital Wellbeing & Regain: split today event queries to avoid parcel truncation, kept soft pauses across MIUI/system overlays via ACTIVITY_STOPPED, retained user-facing system tools, added API 29+ system bucket reconciliation, and rounded durations to the nearest minute.",
-    "Added optional nickname personalization (\"What should Cortyx call you?\") in Onboarding, Settings, Home greetings, and personalized Motivation drops & recaps.",
-    "Decluttered notifications down to 4 clean Android channels (Motivation, App Updates, Recaps & Reminders, Focus Timer) with 48 hidden curated surprise quotes (default 2/day) plus your own custom notifications.",
-    "Removed the 9-second False Block cheat notification and all 2-minute unblock passes; reporting False Block now logs CTX-XXXX diagnostics safely in the local vault with 1-tap WhatsApp or Email receipts.",
-    "Upgraded OTA updates with WorkManager network-aware background checks, scheduled notifyAfter rollout support, daytime update windows (08:00–22:00), and Option B staged cloud release automation."
+    "Fixed immediate startup crash on v2.12.0 release APKs (NoSuchMethodException: androidx.work.impl.WorkDatabase_Impl.<init> stripped by AGP 9 R8 Full Mode during WorkManager initialization).",
+    "Includes all v2.12.0 features: Screen Time Digital Wellbeing parity fix, optional nickname personalization, 4 clean notification channels with 48 hidden surprise quotes, zero-bypass False Block vault, and WorkManager + daytime OTA updates."
   ]
 }
