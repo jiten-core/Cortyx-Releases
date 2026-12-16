@@ -1,29 +1,5 @@
 {
-  "pending": true,
-  "publishAfter": "2026-12-16T12:16:00Z",
-  "manifest": {
-    "versionName": "2.14.0",
-    "versionCode": 37,
-    "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.14.0/Cortyx-2.14.0-universal.apk",
-    "sha256": "087e0f3982970acba22da72b076a746152c80604f0fa79e9b227c77b8db6531a",
-    "sizeBytes": 82785857,
-    "abiUrls": {
-      "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.14.0/Cortyx-2.14.0-arm64.apk"
-    },
-    "abiSha256": {
-      "arm64-v8a": "80c9dd8cda0f3d5c2a89343f572f763c82763aa5d88584880287ebcd6e1dfe36"
-    },
-    "abiSizes": {
-      "arm64-v8a": 29500082
-    },
-    "minAndroidSdk": 26,
-    "mandatory": false,
-    "publishedAt": "",
-    "notifyAfter": "2026-12-16T12:20:00Z",
-    "releaseNotes": [
-      "Upgraded Screen Time accuracy vs Digital Wellbeing & Regain: queries both INTERVAL_DAILY and INTERVAL_BEST (API 29+ visible time), reconciles 85% bucket gaps across Home, Stats, Widgets & Daily Limits, keeps OEM utility apps in totals, and live-refreshes every 15s + on app resume & pull-to-refresh.",
-      "Streamlined Home to 3 focused blocks (Hero + Today + Recent notes capped to 3) with \"Shorts shield\" & \"More tools\" quick links, defaulted Screen Time to Daily with a 1-tap \"Wrong number? Report mismatch\" shortcut, and moved \"Block Shorts & Reels\" to the top of the Block tab.",
-      "Replaced cryptic section titles (Insights & Streaks, Backups & Export, Settings) and upgraded daily motivation notifications to a 7-day rolling quote queue so fresh quotes drop all week even without opening Cortyx."
-    ]
-  }
+  "pending": false,
+  "lastPublishedVersion": "2.14.0",
+  "lastPublishedAt": "2026-12-16T12:55:09Z"
 }
