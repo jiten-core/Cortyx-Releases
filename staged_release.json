@@ -1,5 +1,29 @@
 {
-  "pending": false,
-  "lastPublishedVersion": "2.15.0",
-  "lastPublishedAt": "2026-12-17T04:03:15Z"
+  "pending": true,
+  "publishAfter": "2026-12-19T08:15:00Z",
+  "manifest": {
+    "versionName": "2.16.0",
+    "versionCode": 39,
+    "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.16.0/Cortyx-2.16.0-universal.apk",
+    "sha256": "536a749d1320bb04f2bfa544b1932480ddb1df8b5de79c020067e925c394564f",
+    "sizeBytes": 83146841,
+    "abiUrls": {
+      "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.16.0/Cortyx-2.16.0-arm64.apk"
+    },
+    "abiSha256": {
+      "arm64-v8a": "62ed38bccde843d912792b1c169e427d8e20f2e4d0ba74110ef81d4c1fd1e9f0"
+    },
+    "abiSizes": {
+      "arm64-v8a": 29631694
+    },
+    "minAndroidSdk": 26,
+    "mandatory": false,
+    "publishedAt": "",
+    "notifyAfter": "2026-12-19T08:25:00Z",
+    "releaseNotes": [
+      "Compacted Home Hero with a 2-column Screen Time and Shorts & Reels stat row plus a single unified Today card for Tasks due and Habits so Recent notes sit visibly higher above the fold.",
+      "Unified the 4 primary tabs (Home, Notes, Study, Focus) with shared CortexScaffold framing, switched Home header to left-aligned layout to avoid tight-width squeezing, and deduplicated Drawer navigation vs More Tools.",
+      "Collapsed secondary Focus -> Block sections (Other blocks, What to block & Strict Protections, 24h Timeline & Schedules) into expandable summary cards with live status pills while keeping Shorts & Reels, Blocked Apps, and App Limits immediately open."
+    ]
+  }
 }
