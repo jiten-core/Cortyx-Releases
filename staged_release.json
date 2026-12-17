@@ -1,29 +1,5 @@
 {
-  "pending": true,
-  "publishAfter": "2026-12-17T03:15:00Z",
-  "manifest": {
-    "versionName": "2.15.0",
-    "versionCode": 38,
-    "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.15.0/Cortyx-2.15.0-universal.apk",
-    "sha256": "9857dba14b9500ec8e41744773f8663566a0162492d0999756086bafc9d3599e",
-    "sizeBytes": 83146793,
-    "abiUrls": {
-      "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.15.0/Cortyx-2.15.0-arm64.apk"
-    },
-    "abiSha256": {
-      "arm64-v8a": "e44e17ed513c11c04dacd6563163a08db1d9ee538e108c8e8cf0c5e2e05be63b"
-    },
-    "abiSizes": {
-      "arm64-v8a": 29631642
-    },
-    "minAndroidSdk": 26,
-    "mandatory": false,
-    "publishedAt": "",
-    "notifyAfter": "2026-12-17T03:20:00Z",
-    "releaseNotes": [
-      "Redesigned Quick Feedback and Feedback forms with Category, False Block / Other / Custom issue chips, the multi-line typing box, and up to 3 screenshots right at the top — fixing keyboard cramping and ensuring smooth typing in both forms.",
-      "Added a multi-image gallery uploader (up to 3 photos with zoom preview, Replace, and Remove), pre-captured Screen Time charts on mismatch reports, multi-image Android WhatsApp/Email sharing, and editable Report History bundles.",
-      "Added an offline Notification History Inbox (Bell icon + Drawer) and tap-to-read popup with Copy, Share, and Save to Daily Note while keeping upcoming surprise quotes hidden until delivered."
-    ]
-  }
+  "pending": false,
+  "lastPublishedVersion": "2.15.0",
+  "lastPublishedAt": "2026-12-17T04:03:15Z"
 }
