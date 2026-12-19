@@ -1,28 +1,5 @@
 {
-  "pending": true,
-  "publishAfter": "2026-12-19T08:15:00Z",
-  "manifest": {
-    "versionName": "2.16.0",
-    "versionCode": 39,
-    "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.16.0/Cortyx-2.16.0-universal.apk",
-    "sha256": "a0142b9c7628265e86fe8a35195dd19f13531ec412519928d1fb47083b4e23b2",
-    "sizeBytes": 83146841,
-    "abiUrls": {
-      "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.16.0/Cortyx-2.16.0-arm64.apk"
-    },
-    "abiSha256": {
-      "arm64-v8a": "9daacf471d7d952cb951905bb52049822f9caa619f3c380d9d13b0f1c054d06d"
-    },
-    "abiSizes": {
-      "arm64-v8a": 29631694
-    },
-    "minAndroidSdk": 26,
-    "mandatory": false,
-    "publishedAt": "",
-    "notifyAfter": "2026-12-19T08:25:00Z",
-    "releaseNotes": [
-      "Better UI: side-by-side Screen Time & Shorts stats, unified Today card, consistent tab headers, and collapsible Focus Block controls.",
-      "Better usage accuracy: rebuilt chunked UsageEvents tracking matching Digital Wellbeing (no 2-min pause drift, split-screen/PiP union, uninstalled app support, lockscreen gating, and consistent rounding)."
-    ]
-  }
+  "pending": false,
+  "lastPublishedVersion": "2.16.0",
+  "lastPublishedAt": "2026-12-19T11:53:19Z"
 }

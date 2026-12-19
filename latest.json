@@ -1,25 +1,24 @@
 {
-  "versionName": "2.15.0",
-  "versionCode": 38,
-  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.15.0/Cortyx-2.15.0-universal.apk",
-  "sha256": "9857dba14b9500ec8e41744773f8663566a0162492d0999756086bafc9d3599e",
-  "sizeBytes": 83146793,
+  "versionName": "2.16.0",
+  "versionCode": 39,
+  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.16.0/Cortyx-2.16.0-universal.apk",
+  "sha256": "a0142b9c7628265e86fe8a35195dd19f13531ec412519928d1fb47083b4e23b2",
+  "sizeBytes": 83146841,
   "abiUrls": {
-    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.15.0/Cortyx-2.15.0-arm64.apk"
+    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.16.0/Cortyx-2.16.0-arm64.apk"
   },
   "abiSha256": {
-    "arm64-v8a": "e44e17ed513c11c04dacd6563163a08db1d9ee538e108c8e8cf0c5e2e05be63b"
+    "arm64-v8a": "9daacf471d7d952cb951905bb52049822f9caa619f3c380d9d13b0f1c054d06d"
   },
   "abiSizes": {
-    "arm64-v8a": 29631642
+    "arm64-v8a": 29631694
   },
   "minAndroidSdk": 26,
   "mandatory": false,
-  "publishedAt": "2026-12-17T04:03:15Z",
-  "notifyAfter": "2026-12-17T03:20:00Z",
+  "publishedAt": "2026-12-19T11:53:19Z",
+  "notifyAfter": "2026-12-19T08:25:00Z",
   "releaseNotes": [
-    "Redesigned Quick Feedback and Feedback forms with Category, False Block / Other / Custom issue chips, the multi-line typing box, and up to 3 screenshots right at the top — fixing keyboard cramping and ensuring smooth typing in both forms.",
-    "Added a multi-image gallery uploader (up to 3 photos with zoom preview, Replace, and Remove), pre-captured Screen Time charts on mismatch reports, multi-image Android WhatsApp/Email sharing, and editable Report History bundles.",
-    "Added an offline Notification History Inbox (Bell icon + Drawer) and tap-to-read popup with Copy, Share, and Save to Daily Note while keeping upcoming surprise quotes hidden until delivered."
+    "Better UI: side-by-side Screen Time & Shorts stats, unified Today card, consistent tab headers, and collapsible Focus Block controls.",
+    "Better usage accuracy: rebuilt chunked UsageEvents tracking matching Digital Wellbeing (no 2-min pause drift, split-screen/PiP union, uninstalled app support, lockscreen gating, and consistent rounding)."
   ]
 }
