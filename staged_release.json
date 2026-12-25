@@ -1,5 +1,31 @@
 {
-  "pending": false,
-  "lastPublishedVersion": "2.16.1",
-  "lastPublishedAt": "2026-12-25T18:15:38Z"
+  "pending": true,
+  "publishAfter": "2026-12-26T08:25:00Z",
+  "manifest": {
+    "versionName": "2.17.0",
+    "versionCode": 41,
+    "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.17.0/Cortyx-2.17.0-universal.apk",
+    "sha256": "19e953100c079ee81f0b56f9863521b7434c9d47b6bf42e6aa292faf41e07ea4",
+    "sizeBytes": 83302177,
+    "abiUrls": {
+      "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.17.0/Cortyx-2.17.0-arm64.apk"
+    },
+    "abiSha256": {
+      "arm64-v8a": "bf0dbe0fc7d3805b2804912580aab657eddded09ecc970ab22b967940277a9c0"
+    },
+    "abiSizes": {
+      "arm64-v8a": 29737874
+    },
+    "minAndroidSdk": 26,
+    "mandatory": false,
+    "publishedAt": "",
+    "notifyAfter": "2026-12-26T08:25:00Z",
+    "releaseNotes": [
+      "Universal Banking & UPI Mode: smart detection for regional banks, UPI & wallet apps, per-app auto-pause overrides, and quick-toggle sheet (WhatsApp Pay stays opt-in + Banking Mode Quick Settings tile).",
+      "Regain-grade Screen Time ledger (cortyx_usage.db): persists daily & hourly usage, icons, labels, and Android app categories so uninstalling an app never reduces your Screen Time.",
+      "New Home Screen widgets (2×2 Screen Time Mini, Phone Unlocks sparkline, 10-week Focus Heatmap) plus upgraded 24dp obsidian styling and live Banking Paused indicators.",
+      "Added display size, resolution, DPI, refresh rate & font scale to Feedback diagnostics.",
+      "Upgraded offline update push alerts: faster hourly checks when online plus a live 10-minute countdown notification that auto-removes itself (and stays saved in Notification Inbox)."
+    ]
+  }
 }
