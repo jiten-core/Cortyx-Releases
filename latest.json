@@ -1,22 +1,28 @@
 {
-  "versionName": "2.16.1",
-  "versionCode": 40,
-  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.16.1/Cortyx-2.16.1-universal.apk",
-  "sha256": "8bc61d728a4cf48c6bed6b37e9b5e8b1eeb32af4ece696f7e6153d8bcc7f215f",
-  "sizeBytes": 83245957,
+  "versionName": "2.17.0",
+  "versionCode": 41,
+  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.17.0/Cortyx-2.17.0-universal.apk",
+  "sha256": "c7193bf8f89504e7c4f8d3873cc0bf2512e9cbc189f8bd55210722e141724eaf",
+  "sizeBytes": 83300709,
   "abiUrls": {
-    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.16.1/Cortyx-2.16.1-arm64.apk"
+    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.17.0/Cortyx-2.17.0-arm64.apk"
   },
   "abiSha256": {
-    "arm64-v8a": "7cb8f6035b46f5fea32ceaabdbb8dbf0a8ac90607a5d323b5deb98537b0b287c"
+    "arm64-v8a": "66b3b032b851ff3e8a977b61a0d3bab56ea3f57081f5f5c2d4b9e44177168359"
   },
   "abiSizes": {
-    "arm64-v8a": 29714426
+    "arm64-v8a": 29720026
   },
   "minAndroidSdk": 26,
   "mandatory": false,
-  "publishedAt": "2026-12-25T18:15:38Z",
+  "publishedAt": "2026-12-26T08:40:43Z",
+  "notifyAfter": "2026-12-26T08:25:00Z",
   "releaseNotes": [
-    "Improvements"
+    "Removed Banking Shield and switched to strict package-scoped Accessibility (serviceInfo.packageNames): Android now only sends Cortyx events from apps you block/limit, supported Shorts/Reels apps, and browsers — never banking, UPI, WhatsApp, or unrelated apps.",
+    "Warm, mood- & rhythm-based surprise notifications (170 hidden quotes): new Warm tone, no-repeat shuffle-bag, varied titles, optional 1-tap Mood check-in (resets after 20h), and per-user cohort & time jitter.",
+    "Regain-grade Screen Time ledger (cortyx_usage.db): persists daily & hourly usage, icons, labels, and Android app categories so uninstalling an app never reduces your Screen Time.",
+    "New Home Screen widgets (2×2 Screen Time Mini, Phone Unlocks sparkline, 10-week Focus Heatmap) plus upgraded 24dp obsidian styling.",
+    "Added display size, resolution, DPI, refresh rate, font scale & signing provenance to Feedback diagnostics.",
+    "Faster offline OTA update alerts: event-driven 15-min throttled checks on network regain, phone unlock & resume alongside hourly WorkManager checks and a 10-min live countdown notification."
   ]
 }
