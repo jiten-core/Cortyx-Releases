@@ -1,25 +1,24 @@
 {
-  "versionName": "2.18.0",
-  "versionCode": 42,
-  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.18.0/Cortyx-2.18.0-universal.apk",
-  "sha256": "c6c5c671684535902ad113f841c339669094e45c9edf30c3d8fdb4c828efab17",
-  "sizeBytes": 83500391,
+  "versionName": "2.18.1",
+  "versionCode": 43,
+  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.18.1/Cortyx-2.18.1-universal.apk",
+  "sha256": "6d727148eecbd991fbfb82bc409244e76c391260d236ecc7146104d8a67453b9",
+  "sizeBytes": 83550551,
   "abiUrls": {
-    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.18.0/Cortyx-2.18.0-arm64.apk"
+    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.18.1/Cortyx-2.18.1-arm64.apk"
   },
   "abiSha256": {
-    "arm64-v8a": "37241710025d2b7bbbb93045df6b828d83a1daf7cecf2aeb09ef340b8473bce7"
+    "arm64-v8a": "5fbe2ddcea0aed11848faf10f64293fcc693089d125b96687b100d5ed8021bc6"
   },
   "abiSizes": {
-    "arm64-v8a": 29903308
+    "arm64-v8a": 29953468
   },
   "minAndroidSdk": 26,
   "mandatory": false,
-  "publishedAt": "2026-12-26T12:09:20Z",
+  "publishedAt": "2026-12-26T12:32:35Z",
   "releaseNotes": [
-    "New Cat-in-Shield brand identity: updated Android launcher icons and replaced the old pencil/alarm notification icons with a crisp monochrome white Cat-in-Shield status-bar icon tinted in warm Sand Bronze.",
-    "Added the Soft Paper Cat & glowing Amber-Sage Cortex Gem companion across Home, Deep Focus, Mindful Pause, Distraction Shield (\"App is Resting\"), Onboarding, Study Decks, and Knowledge Graph.",
-    "Upgraded the floating pill bottom navigation bar (warm bronze active pill), added the \"Persists even if uninstalled (Usage Ledger)\" badge in Stats, and refined calm Obsidian / Warm Paper / Quiet Sage contrast.",
-    "Kept all companion art ultra-lightweight locally (~65 KB total WebP) with zero network fetches and zero changes to strict package-scoped Accessibility privacy."
+    "True Dark & Light Cat-in-Shield logos: swapped the cream-only launcher sticker for an obsidian tuxedo Cat icon on dark surfaces and warm cream Cat icon on light surfaces, plus Android 13+ monochrome themed icon support.",
+    "Refined the monochrome status-bar Cat notification icon for sharper readability at 24dp across the Android shade.",
+    "Fixed Light Mode onboarding/home seams so Warm Paper and Obsidian Dark feel equally polished, verified visually on a live Pixel 7 Pro emulator."
   ]
 }
