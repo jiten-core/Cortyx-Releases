@@ -1,24 +1,26 @@
 {
-  "versionName": "2.18.1",
-  "versionCode": 43,
-  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.18.1/Cortyx-2.18.1-universal.apk",
-  "sha256": "6d727148eecbd991fbfb82bc409244e76c391260d236ecc7146104d8a67453b9",
-  "sizeBytes": 83550551,
+  "versionName": "2.19.0",
+  "versionCode": 44,
+  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.19.0/Cortyx-2.19.0-universal.apk",
+  "sha256": "f94aeb79e918cbbaa9ac4ab2df48af1d4fdbd076ac71ee5dd6fd4951d6beb365",
+  "sizeBytes": 83810186,
   "abiUrls": {
-    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.18.1/Cortyx-2.18.1-arm64.apk"
+    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.19.0/Cortyx-2.19.0-arm64.apk"
   },
   "abiSha256": {
-    "arm64-v8a": "5fbe2ddcea0aed11848faf10f64293fcc693089d125b96687b100d5ed8021bc6"
+    "arm64-v8a": "5dbb126be106f0a80cff3299a50241df0826db67a9b12ceeb405c7708ec27455"
   },
   "abiSizes": {
-    "arm64-v8a": 29953468
+    "arm64-v8a": 30131187
   },
   "minAndroidSdk": 26,
   "mandatory": false,
-  "publishedAt": "2026-12-26T12:32:35Z",
+  "publishedAt": "2026-12-26T13:24:54Z",
   "releaseNotes": [
-    "True Dark & Light Cat-in-Shield logos: swapped the cream-only launcher sticker for an obsidian tuxedo Cat icon on dark surfaces and warm cream Cat icon on light surfaces, plus Android 13+ monochrome themed icon support.",
-    "Refined the monochrome status-bar Cat notification icon for sharper readability at 24dp across the Android shade.",
-    "Fixed Light Mode onboarding/home seams so Warm Paper and Obsidian Dark feel equally polished, verified visually on a live Pixel 7 Pro emulator."
+    "New Cat Companion live widget: uses Android ViewFlipper to cycle calmly between Cat moods (Shield, Goal Met, Quiet Hours Sleeping, Resting), live Screen Time/Unlocks, and warm micro-notes.",
+    "Live ticking Focus Goal widget: replaced the static countdown image with a native Android Chronometer that ticks every second while a focus session runs.",
+    "True Light & Dark Home Screen widgets: all 10 native widgets now follow Android Warm Paper Light & Obsidian Dark automatically.",
+    "Calm 60fps motion & lazy-thumb UX: wired gentle breathing rings, staggered card reveals, tactile tap scales (respecting reduced motion), and 1-tap 15/25/45/60m duration chips right above Start Focus.",
+    "Added Obsidian Dark / Warm Paper Light launcher icon switcher in Settings while keeping Android 13+ Material You monochrome support."
   ]
 }
