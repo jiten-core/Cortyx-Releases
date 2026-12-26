@@ -5,27 +5,28 @@
     "versionName": "2.17.0",
     "versionCode": 41,
     "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.17.0/Cortyx-2.17.0-universal.apk",
-    "sha256": "6ba86d041a518e2d8a575cea683f6f87124e4c3d9256121ec59f378019140a9b",
-    "sizeBytes": 83302177,
+    "sha256": "c7193bf8f89504e7c4f8d3873cc0bf2512e9cbc189f8bd55210722e141724eaf",
+    "sizeBytes": 83300709,
     "abiUrls": {
       "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.17.0/Cortyx-2.17.0-arm64.apk"
     },
     "abiSha256": {
-      "arm64-v8a": "21d60f68dd5124d26fe7ce1bdfae7c71d299834af9228e412e570a1a3af1879e"
+      "arm64-v8a": "66b3b032b851ff3e8a977b61a0d3bab56ea3f57081f5f5c2d4b9e44177168359"
     },
     "abiSizes": {
-      "arm64-v8a": 29737874
+      "arm64-v8a": 29720026
     },
     "minAndroidSdk": 26,
     "mandatory": false,
     "publishedAt": "",
     "notifyAfter": "2026-12-26T08:25:00Z",
     "releaseNotes": [
-      "Hardened Banking & UPI Mode: zero-race Shield + guard shutdown, new Pause & Open launcher inside Banking Apps, expanded NPCI/UPI/bank detection, 1-tap Reopen Bank notification action, and clear sideload/certificate provenance info (keeping OTA update compatibility).",
+      "Removed Banking Shield and switched to strict package-scoped Accessibility (serviceInfo.packageNames): Android now only sends Cortyx events from apps you block/limit, supported Shorts/Reels apps, and browsers — never banking, UPI, WhatsApp, or unrelated apps.",
+      "Warm, mood- & rhythm-based surprise notifications (170 hidden quotes): new Warm tone, no-repeat shuffle-bag, varied titles, optional 1-tap Mood check-in (resets after 20h), and per-user cohort & time jitter.",
       "Regain-grade Screen Time ledger (cortyx_usage.db): persists daily & hourly usage, icons, labels, and Android app categories so uninstalling an app never reduces your Screen Time.",
-      "New Home Screen widgets (2×2 Screen Time Mini, Phone Unlocks sparkline, 10-week Focus Heatmap) plus upgraded 24dp obsidian styling and live Banking Paused indicators.",
+      "New Home Screen widgets (2×2 Screen Time Mini, Phone Unlocks sparkline, 10-week Focus Heatmap) plus upgraded 24dp obsidian styling.",
       "Added display size, resolution, DPI, refresh rate, font scale & signing provenance to Feedback diagnostics.",
-      "Upgraded offline update push alerts: faster hourly checks when online plus a live 10-minute countdown notification that auto-removes itself (and stays saved in Notification Inbox)."
+      "Faster offline OTA update alerts: event-driven 15-min throttled checks on network regain, phone unlock & resume alongside hourly WorkManager checks and a 10-min live countdown notification."
     ]
   }
 }
