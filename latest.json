@@ -1,25 +1,25 @@
 {
-  "versionName": "2.19.1",
-  "versionCode": 45,
-  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.19.1/Cortyx-2.19.1-universal.apk",
-  "sha256": "b7ed204bfef9d85e0935eb450fa45d6248f8502ecb6cd81d8d5ebe65684a9831",
-  "sizeBytes": 83875726,
+  "versionName": "2.20.0",
+  "versionCode": 46,
+  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.20.0/Cortyx-2.20.0-universal.apk",
+  "sha256": "8708e83c49dd7ab159a835caceb062b81f5d5841746c75ea15952c50954f35ad",
+  "sizeBytes": 83941538,
   "abiUrls": {
-    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.19.1/Cortyx-2.19.1-arm64.apk"
+    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.20.0/Cortyx-2.20.0-arm64.apk"
   },
   "abiSha256": {
-    "arm64-v8a": "13d84660dfb4ef52467025365512ccf00cfc126d7b0ea8b13d316d2ecb5f06fa"
+    "arm64-v8a": "cf458d5011d8b76b998c6a3c7f5e50822d3f3fcab9bfb5985dfa7fd16c780117"
   },
   "abiSizes": {
-    "arm64-v8a": 30131187
+    "arm64-v8a": 30164231
   },
   "minAndroidSdk": 26,
   "mandatory": false,
-  "publishedAt": "2026-12-26T16:10:30Z",
+  "publishedAt": "2026-12-27T12:51:20Z",
   "releaseNotes": [
-    "Instant 1-tap updates: Cortyx now silently pre-downloads and SHA-256 verifies new APKs over Wi-Fi or Mobile Data in the background, turning update notifications straight into \"Install Now\".",
-    "Updates sheet detects already-verified background APKs automatically and jumps straight to Android's installer with zero wait.",
-    "Added \"Auto-download updates (Wi-Fi & Mobile Data)\" toggle in Settings (enabled by default).",
-    "Polished Light Mode Home Focus Ring track contrast and tightened Focus tab spacing so \"Start focus\" sits cleanly above the floating navigation bar."
+    "New Clock & Day widget (4×2): live native TextClock respecting 12h/24h, weekday & date, next due task, screen time, + Task & 1-tap Focus.",
+    "New Month Calendar widget (4×3): razor-sharp 42-cell tappable calendar grid with month pager (‹ Today ›), overdue/due task dots, and Focus-day dots.",
+    "New Today & Week Tasks widget (4×2): interactive 7-day strip with scrollable checklist and instant 1-tap checkbox completion (syncs back to SQLite & rolls recurring tasks forward).",
+    "New Day & Due Tile widget (2×2): compact desk-calendar date & due badge with quick + Task, plus automatic midnight rollover and global widget sync across all 14 widgets."
   ]
 }
