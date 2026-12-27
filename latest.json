@@ -1,26 +1,27 @@
 {
-  "versionName": "2.21.0",
-  "versionCode": 47,
-  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.21.0/Cortyx-2.21.0-universal.apk",
-  "sha256": "65565ce0d74577ff0fdba53f6ad4506db689a16997eac38804934edb897c3cba",
-  "sizeBytes": 84056750,
+  "versionName": "3.0.0",
+  "versionCode": 48,
+  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/3.0.0/Cortyx-3.0.0-universal.apk",
+  "sha256": "a838d9907710612cc3964deecd73499f36fb97618b54da9b115d111c6a6bc805",
+  "sizeBytes": 84203191,
   "abiUrls": {
-    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/2.21.0/Cortyx-2.21.0-arm64.apk"
+    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/3.0.0/Cortyx-3.0.0-arm64.apk"
   },
   "abiSha256": {
-    "arm64-v8a": "740dbc293509ec0bc1e8ff4fc4a32c88d75a4431161caaaca4ae00b7f0e90b47"
+    "arm64-v8a": "44e71301cb6d4af649409a3f93265157cf6aa41e6a3bc4f50395b4c55e3ac930"
   },
   "abiSizes": {
-    "arm64-v8a": 30230303
+    "arm64-v8a": 30294824
   },
   "minAndroidSdk": 26,
   "mandatory": false,
-  "publishedAt": "2026-12-27T16:32:11Z",
+  "publishedAt": "2026-12-27T20:19:04Z",
   "releaseNotes": [
-    "New Thumb Command Dock: 4-tab floating pill paired with a right-thumb \"+\" Action Orb — tap for quick actions or hold for the Command Hub (Search, Inbox, Daily Note, Feedback, Tasks, Tools, Backup & Settings).",
-    "Bottom-anchored controls everywhere: moved Focus/Block/Stats (now swipeable), Notes List/Graph + Daily/Folders, Tasks pills + human-readable Monday-first \"December 2026\" Calendar, Task Editor Save/Quick-Due bar, and Review Source/End utility row + 56dp rating bar into natural thumb reach.",
-    "Unified Note Editor bottom dock: replaced 5 crowded top-bar icons with a sticky bottom bar (Save, Link, Reading View, More) that stays reachable in both Edit and Preview modes.",
-    "Quick Capture in <= 2 taps (Task, Note to Daily, or 15/25/45/60m Focus) plus whisper-clean Home headers that hide top icons until an unread alert arrives.",
-    "OTA cache hygiene & fast upgrade pill: automatically deletes stale pre-downloaded APKs once up to date and surfaces a 1-tap \"Install vX.Y.Z Now\" banner right on Home when a verified update is ready."
+    "New Focus-First front door: living origami Cat + glowing Cortex Gem hero card, crisp Goal ring, ultra-quiet Cat avatar & streak header, Screen Time & Next up cards, and bold high-contrast \"Start focus ▶\" pill.",
+    "New Timer Setup Sheet & Active Focus Session: clean Timer / Pomodoro / Stopwatch switcher, - 25m + stepper, Blocked apps & golden Strict Focus tiles, and a serene sleeping Cat + glowing Gem countdown screen.",
+    "New Shield tab: horizontal rule cards, YouTube Shorts & IG Reels cards with live green \"● Blocking\" strips, and clean 3-column App Buckets (all free & offline).",
+    "New Progress view: smiling peering Cat, 3 micro-rings (Screen time, Focus today, Day streak), 7-day dashed strip with mini Cat on today, and minimalist hourly bar chart.",
+    "Single clean 4-tab floating dock (Focus · Notes · Study · Shield) — no stacked double bars — with Tasks, Search, Inbox, Feedback, and Settings 1 tap away from the Cat avatar.",
+    "Fixed the MIUI wake/keyguard unlock-spike bug (prevents inflated counts like 602 unlocks after midnight) with a 10s burst guard and self-healing sync."
   ]
 }
