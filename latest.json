@@ -1,27 +1,27 @@
 {
-  "versionName": "3.0.0",
-  "versionCode": 48,
-  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/3.0.0/Cortyx-3.0.0-universal.apk",
-  "sha256": "a838d9907710612cc3964deecd73499f36fb97618b54da9b115d111c6a6bc805",
-  "sizeBytes": 84203191,
+  "versionName": "3.1.0",
+  "versionCode": 49,
+  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/3.1.0/Cortyx-3.1.0-universal.apk",
+  "sha256": "dd36d6fa4dea0805da8f89b33981ba9e97a69985bde2e0e538b0e9069d3bf324",
+  "sizeBytes": 84299594,
   "abiUrls": {
-    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/3.0.0/Cortyx-3.0.0-arm64.apk"
+    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/3.1.0/Cortyx-3.1.0-arm64.apk"
   },
   "abiSha256": {
-    "arm64-v8a": "44e71301cb6d4af649409a3f93265157cf6aa41e6a3bc4f50395b4c55e3ac930"
+    "arm64-v8a": "2e04335817c6b3a8416ac57511e1d9a9833bb71b006f01ea470b5f9f5fe23e3c"
   },
   "abiSizes": {
-    "arm64-v8a": 30294824
+    "arm64-v8a": 30358455
   },
   "minAndroidSdk": 26,
   "mandatory": false,
-  "publishedAt": "2026-12-27T20:19:04Z",
+  "publishedAt": "2026-12-28T05:41:59Z",
   "releaseNotes": [
-    "New Focus-First front door: living origami Cat + glowing Cortex Gem hero card, crisp Goal ring, ultra-quiet Cat avatar & streak header, Screen Time & Next up cards, and bold high-contrast \"Start focus ▶\" pill.",
-    "New Timer Setup Sheet & Active Focus Session: clean Timer / Pomodoro / Stopwatch switcher, - 25m + stepper, Blocked apps & golden Strict Focus tiles, and a serene sleeping Cat + glowing Gem countdown screen.",
-    "New Shield tab: horizontal rule cards, YouTube Shorts & IG Reels cards with live green \"● Blocking\" strips, and clean 3-column App Buckets (all free & offline).",
-    "New Progress view: smiling peering Cat, 3 micro-rings (Screen time, Focus today, Day streak), 7-day dashed strip with mini Cat on today, and minimalist hourly bar chart.",
-    "Single clean 4-tab floating dock (Focus · Notes · Study · Shield) — no stacked double bars — with Tasks, Search, Inbox, Feedback, and Settings 1 tap away from the Cat avatar.",
-    "Fixed the MIUI wake/keyguard unlock-spike bug (prevents inflated counts like 602 unlocks after midnight) with a 10s burst guard and self-healing sync."
+    "All 14 home-screen widgets upgraded with live Dawn, Day, Dusk & Starry Night sky scenes — twinkling stars, glowing crescent moon, and sleeping origami Cat automatically appear at night (battery-safe phase alarm, zero polling).",
+    "New iOS-style Digital Clock & Day widget with 3 selectable font styles: Rounded Bold, Editorial Serif, and Mono Tech — ticking natively every minute.",
+    "New iOS-style Calendar & Day Tile widgets with 5 customizable accent colors: classic Coral Red, Amber Gold, Sage, Indigo, and Mono.",
+    "Widget Style Studio right inside Home Screen Widgets: live preview & instant switching for Sky Mode (Auto · Night · Day), Clock Font, and Calendar Accent.",
+    "Warm personalized greetings (\"Good morning, <Name>\" / \"Sleep well, <Name>\") across the Focus Stage, live Clock widget, and Cat Companion widget.",
+    "Rebuilt dynamic mobile-first cortyx.net showcase with live Day/Night widget previewer, real Dark & Light screenshots, and evergreen latest APK download."
   ]
 }
