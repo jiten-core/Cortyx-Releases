@@ -1,27 +1,25 @@
 {
-  "versionName": "3.2.1",
-  "versionCode": 51,
-  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/3.2.1/Cortyx-3.2.1-universal.apk",
-  "sha256": "4fbb8a5464394e770f2fd8693ff9b3bc1080b880853f9d0b510c80dde870e87a",
-  "sizeBytes": 84644198,
+  "versionName": "3.2.2",
+  "versionCode": 52,
+  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/3.2.2/Cortyx-3.2.2-universal.apk",
+  "sha256": "508180af899ccbb4f1bede6cb464974aea58c7e56947d81e6be969ef9e36c6a0",
+  "sizeBytes": 84855878,
   "abiUrls": {
-    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/3.2.1/Cortyx-3.2.1-arm64.apk"
+    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/3.2.2/Cortyx-3.2.2-arm64.apk"
   },
   "abiSha256": {
-    "arm64-v8a": "1374865d61339e5d22f8142dd669ac506c1faada089d2c0ded741a28be7f51f3"
+    "arm64-v8a": "28bf2da7f5ac56afc69c259b7a929ad1907f784a8f40801ce8d29996b6482429"
   },
   "abiSizes": {
-    "arm64-v8a": 30490071
+    "arm64-v8a": 30636215
   },
   "minAndroidSdk": 26,
   "mandatory": false,
-  "publishedAt": "2026-12-28T07:45:18Z",
+  "publishedAt": "2026-12-28T08:28:45Z",
   "releaseNotes": [
-    "Color-coded Screen Time bar on Home & Donut widgets (Terracotta Distracting, Sage Productive, Slate Other) — no more all-green distracting bars.",
-    "Upgraded Progress with 7-day switcher, real app icons, category filters, and \"Removed\" badges for uninstalled apps.",
-    "Tap any app row to re-tag or set daily limits (15m–2h) in one quick sheet.",
-    "Added compact Shorts & Reels strip and collapsible More Insights (Focus Score, Story PNG, Session History).",
-    "Fixed stale unlock spikes (\"400 unlocks\") using honest OS keyguard counts.",
-    "Cortyx is counted in Screen Time (Digital Wellbeing style), and Shield Custom Sites shows only sites you added."
+    "Full Daily | Weekly Screen Time switch with 7-day stacked bars, avg/day, 14-day trend, Highlights & Weekly Top Apps.",
+    "New Weekly Screen Time (4×2) Android widget — tap to open Weekly view directly.",
+    "Upgraded Clock & Day widget (bigger centered clock + Screen Time bar), plus cleaner Donut & Mini widgets.",
+    "Fixed 18+ Adult Blocking: rebuilt full root-domain blocklist (18,000 sites), faster matching, mirror/typo guard & 5 more browsers."
   ]
 }
