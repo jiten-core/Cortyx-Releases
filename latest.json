@@ -1,25 +1,25 @@
 {
-  "versionName": "3.2.2",
-  "versionCode": 52,
-  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/3.2.2/Cortyx-3.2.2-universal.apk",
-  "sha256": "508180af899ccbb4f1bede6cb464974aea58c7e56947d81e6be969ef9e36c6a0",
-  "sizeBytes": 84855878,
+  "versionName": "3.2.3",
+  "versionCode": 53,
+  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/3.2.3/Cortyx-3.2.3-universal.apk",
+  "sha256": "4e6df01d5db537765c797d49b1afb408c25c6088f151cc12fb09b6cf3cbfcff0",
+  "sizeBytes": 84968550,
   "abiUrls": {
-    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/3.2.2/Cortyx-3.2.2-arm64.apk"
+    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/3.2.3/Cortyx-3.2.3-arm64.apk"
   },
   "abiSha256": {
-    "arm64-v8a": "28bf2da7f5ac56afc69c259b7a929ad1907f784a8f40801ce8d29996b6482429"
+    "arm64-v8a": "f162a0e43be36c2a7a119839c250f5268d974e4667935afa675b99d38feff1bc"
   },
   "abiSizes": {
-    "arm64-v8a": 30636215
+    "arm64-v8a": 30666967
   },
   "minAndroidSdk": 26,
   "mandatory": false,
-  "publishedAt": "2026-12-28T08:28:45Z",
+  "publishedAt": "2026-12-28T15:47:00Z",
   "releaseNotes": [
-    "Full Daily | Weekly Screen Time switch with 7-day stacked bars, avg/day, 14-day trend, Highlights & Weekly Top Apps.",
-    "New Weekly Screen Time (4×2) Android widget — tap to open Weekly view directly.",
-    "Upgraded Clock & Day widget (bigger centered clock + Screen Time bar), plus cleaner Donut & Mini widgets.",
-    "Fixed 18+ Adult Blocking: rebuilt full root-domain blocklist (18,000 sites), faster matching, mirror/typo guard & 5 more browsers."
+    "Your origami Cat now reacts live to your real day: Shield On, Goal Met, Take a Breath (90m+ distracting / 30+ reels / limit hit), Flow, Resting & Ready.",
+    "Tap the Cat on Home to see why it feels that way, your streak stage & a quick action.",
+    "Added Companion Cat toggle in Settings → Appearance (turn off anytime for pure Minimal Mode).",
+    "Synced the Android Companion widget with the exact same live moods and poses."
   ]
 }
