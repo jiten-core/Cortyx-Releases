@@ -1,27 +1,29 @@
 {
-  "versionName": "3.1.0",
-  "versionCode": 49,
-  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/3.1.0/Cortyx-3.1.0-universal.apk",
-  "sha256": "dd36d6fa4dea0805da8f89b33981ba9e97a69985bde2e0e538b0e9069d3bf324",
-  "sizeBytes": 84299594,
+  "versionName": "3.2.0",
+  "versionCode": 50,
+  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/3.2.0/Cortyx-3.2.0-universal.apk",
+  "sha256": "f6c40fe07472d742dea67719c5a0d4463b78ec21bccc18ea1ea1e2117ec77a40",
+  "sizeBytes": 84332622,
   "abiUrls": {
-    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/3.1.0/Cortyx-3.1.0-arm64.apk"
+    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/3.2.0/Cortyx-3.2.0-arm64.apk"
   },
   "abiSha256": {
-    "arm64-v8a": "2e04335817c6b3a8416ac57511e1d9a9833bb71b006f01ea470b5f9f5fe23e3c"
+    "arm64-v8a": "d498c6048a20219998b933feadd4a21bd62634d110fba90c1c1751e3357117e1"
   },
   "abiSizes": {
-    "arm64-v8a": 30358455
+    "arm64-v8a": 30358719
   },
   "minAndroidSdk": 26,
   "mandatory": false,
-  "publishedAt": "2026-12-28T05:41:59Z",
+  "publishedAt": "2026-12-28T07:06:33Z",
   "releaseNotes": [
-    "All 14 home-screen widgets upgraded with live Dawn, Day, Dusk & Starry Night sky scenes — twinkling stars, glowing crescent moon, and sleeping origami Cat automatically appear at night (battery-safe phase alarm, zero polling).",
-    "New iOS-style Digital Clock & Day widget with 3 selectable font styles: Rounded Bold, Editorial Serif, and Mono Tech — ticking natively every minute.",
-    "New iOS-style Calendar & Day Tile widgets with 5 customizable accent colors: classic Coral Red, Amber Gold, Sage, Indigo, and Mono.",
-    "Widget Style Studio right inside Home Screen Widgets: live preview & instant switching for Sky Mode (Auto · Night · Day), Clock Font, and Calendar Accent.",
-    "Warm personalized greetings (\"Good morning, <Name>\" / \"Sleep well, <Name>\") across the Focus Stage, live Clock widget, and Cat Companion widget.",
-    "Rebuilt dynamic mobile-first cortyx.net showcase with live Day/Night widget previewer, real Dark & Light screenshots, and evergreen latest APK download."
+    "Fixed real-phone screen-time undercounting (events_v3): eliminated MIUI keyguardLocked session drops, raised multi-activity stack depth (4 → 24), and verified against Xiaomi dumpsys usagestats.",
+    "Remade Progress as a click-to-see Screen Time & Focus Studio: segmented category bar, interactive tap-to-scrub hourly bars, inline Top 5 Apps, and top Help / Bug Report button.",
+    "Original Cortyx Quiet Paper Studio identity (Smoked Walnut / Warm Rag Paper + Amber-Gold Cortex Gem) replacing the Regain-style white/green CTA.",
+    "2-Tier Mindful Overlay: opening a limited app shows remaining daily budget + \"Take a deep breath\" with 2m / 5m / 10m / 20m session reminders; hitting daily limit plays a calm 3s auto-return overlay (hard bounces Home after 3 reopen strikes).",
+    "Heavy Anti-Impulse Unlock Lock: disabling YouTube Shorts, IG Reels, 18+ Adult Blocking, or active schedules requires a continuous 30–120m countdown (no easy pause; leaving saves remaining time).",
+    "Private 18+ Adult Blocking card (never exposes raw adult domain lists or counts) + fixed \"1 app\" grammar.",
+    "Fixed Note Editor formatting toolbar so Bold, Italic, H1, H2, Checklist, Link, Image, ::, {{}}, Quote & Code stay glued right above the keyboard + added 1-tap lazy-thumb + New Note button.",
+    "Added top Help / Bug Report buttons on Focus, Shield, Progress, and Settings; unified Origami Cat art on Study."
   ]
 }
