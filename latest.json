@@ -1,29 +1,27 @@
 {
-  "versionName": "3.2.0",
-  "versionCode": 50,
-  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/3.2.0/Cortyx-3.2.0-universal.apk",
-  "sha256": "f6c40fe07472d742dea67719c5a0d4463b78ec21bccc18ea1ea1e2117ec77a40",
-  "sizeBytes": 84332622,
+  "versionName": "3.2.1",
+  "versionCode": 51,
+  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/3.2.1/Cortyx-3.2.1-universal.apk",
+  "sha256": "4fbb8a5464394e770f2fd8693ff9b3bc1080b880853f9d0b510c80dde870e87a",
+  "sizeBytes": 84644198,
   "abiUrls": {
-    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/3.2.0/Cortyx-3.2.0-arm64.apk"
+    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/3.2.1/Cortyx-3.2.1-arm64.apk"
   },
   "abiSha256": {
-    "arm64-v8a": "d498c6048a20219998b933feadd4a21bd62634d110fba90c1c1751e3357117e1"
+    "arm64-v8a": "1374865d61339e5d22f8142dd669ac506c1faada089d2c0ded741a28be7f51f3"
   },
   "abiSizes": {
-    "arm64-v8a": 30358719
+    "arm64-v8a": 30490071
   },
   "minAndroidSdk": 26,
   "mandatory": false,
-  "publishedAt": "2026-12-28T07:06:33Z",
+  "publishedAt": "2026-12-28T07:45:18Z",
   "releaseNotes": [
-    "Fixed real-phone screen-time undercounting (events_v3): eliminated MIUI keyguardLocked session drops, raised multi-activity stack depth (4 → 24), and verified against Xiaomi dumpsys usagestats.",
-    "Remade Progress as a click-to-see Screen Time & Focus Studio: segmented category bar, interactive tap-to-scrub hourly bars, inline Top 5 Apps, and top Help / Bug Report button.",
-    "Original Cortyx Quiet Paper Studio identity (Smoked Walnut / Warm Rag Paper + Amber-Gold Cortex Gem) replacing the Regain-style white/green CTA.",
-    "2-Tier Mindful Overlay: opening a limited app shows remaining daily budget + \"Take a deep breath\" with 2m / 5m / 10m / 20m session reminders; hitting daily limit plays a calm 3s auto-return overlay (hard bounces Home after 3 reopen strikes).",
-    "Heavy Anti-Impulse Unlock Lock: disabling YouTube Shorts, IG Reels, 18+ Adult Blocking, or active schedules requires a continuous 30–120m countdown (no easy pause; leaving saves remaining time).",
-    "Private 18+ Adult Blocking card (never exposes raw adult domain lists or counts) + fixed \"1 app\" grammar.",
-    "Fixed Note Editor formatting toolbar so Bold, Italic, H1, H2, Checklist, Link, Image, ::, {{}}, Quote & Code stay glued right above the keyboard + added 1-tap lazy-thumb + New Note button.",
-    "Added top Help / Bug Report buttons on Focus, Shield, Progress, and Settings; unified Origami Cat art on Study."
+    "Color-coded Screen Time bar on Home & Donut widgets (Terracotta Distracting, Sage Productive, Slate Other) — no more all-green distracting bars.",
+    "Upgraded Progress with 7-day switcher, real app icons, category filters, and \"Removed\" badges for uninstalled apps.",
+    "Tap any app row to re-tag or set daily limits (15m–2h) in one quick sheet.",
+    "Added compact Shorts & Reels strip and collapsible More Insights (Focus Score, Story PNG, Session History).",
+    "Fixed stale unlock spikes (\"400 unlocks\") using honest OS keyguard counts.",
+    "Cortyx is counted in Screen Time (Digital Wellbeing style), and Shield Custom Sites shows only sites you added."
   ]
 }
