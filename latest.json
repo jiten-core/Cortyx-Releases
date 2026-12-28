@@ -1,25 +1,26 @@
 {
-  "versionName": "3.2.3",
-  "versionCode": 53,
-  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/3.2.3/Cortyx-3.2.3-universal.apk",
-  "sha256": "4e6df01d5db537765c797d49b1afb408c25c6088f151cc12fb09b6cf3cbfcff0",
-  "sizeBytes": 84968550,
+  "versionName": "4.0.0",
+  "versionCode": 54,
+  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/4.0.0/Cortyx-4.0.0-universal.apk",
+  "sha256": "265a59afc7fbcc5ff82ae0f91ed33357982905a394f47d0b82121ae42082d97f",
+  "sizeBytes": 85018150,
   "abiUrls": {
-    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/3.2.3/Cortyx-3.2.3-arm64.apk"
+    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/4.0.0/Cortyx-4.0.0-arm64.apk"
   },
   "abiSha256": {
-    "arm64-v8a": "f162a0e43be36c2a7a119839c250f5268d974e4667935afa675b99d38feff1bc"
+    "arm64-v8a": "76195885af19f6990eef62634249ba90f42c8bf2180c5fb1241f1be5a7881946"
   },
   "abiSizes": {
-    "arm64-v8a": 30666967
+    "arm64-v8a": 30667415
   },
   "minAndroidSdk": 26,
   "mandatory": false,
-  "publishedAt": "2026-12-28T15:47:00Z",
+  "publishedAt": "2026-12-28T20:38:12Z",
   "releaseNotes": [
-    "Your origami Cat now reacts live to your real day: Shield On, Goal Met, Take a Breath (90m+ distracting / 30+ reels / limit hit), Flow, Resting & Ready.",
-    "Tap the Cat on Home to see why it feels that way, your streak stage & a quick action.",
-    "Added Companion Cat toggle in Settings → Appearance (turn off anytime for pure Minimal Mode).",
-    "Synced the Android Companion widget with the exact same live moods and poses."
+    "One unified Calm Paper Obsidian & Warm Paper Light theme across every screen — plus fixed Accent picker & unmistakable ON switches.",
+    "Animated walking/floating Cat with rotating Warm Roast speech bubbles, functional Focus Energy % Gem, and non-truncating full-name greeting.",
+    "Lazy-thumb Daily | Weekly Screen Time switch, exact rounded totals, cleaner rows, and 1-tap Progress access from every tab.",
+    "Honest Banking Pause sheet (1-tap Accessibility jump + 10m restore reminder + live self-check), dedicated Privacy & Permissions screen, and redesigned PIN Lock.",
+    "Warm Roast notification tone, accurate Inbox dates, clean markdown previews, Grammar & Tools Hub polish, and all 15 widgets synced to your live Accent & Energy %."
   ]
 }
