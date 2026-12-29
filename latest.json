@@ -1,25 +1,25 @@
 {
-  "versionName": "4.1.0",
-  "versionCode": 55,
-  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/4.1.0/Cortyx-4.1.0-universal.apk",
-  "sha256": "605619eeb49010ba46cdf9ca6b1cd51b478d96a6e0edd3c09b87a36be9fcae27",
-  "sizeBytes": 85168687,
+  "versionName": "4.2.0",
+  "versionCode": 56,
+  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/4.2.0/Cortyx-4.2.0-universal.apk",
+  "sha256": "981a939228e4e653ac5fe8ba82b08cc08922abb5925eda1548112cf0bc75196c",
+  "sizeBytes": 85747767,
   "abiUrls": {
-    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/4.1.0/Cortyx-4.1.0-arm64.apk"
+    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/4.2.0/Cortyx-4.2.0-arm64.apk"
   },
   "abiSha256": {
-    "arm64-v8a": "f984808cd3a23bf4ba2e9969ad453940b355145855ae1072d57fa136149087b2"
+    "arm64-v8a": "d47ef4eae6af6f5a103bcdf97e2d436a071a8d9d9cf78767630a7deac2fd9098"
   },
   "abiSizes": {
-    "arm64-v8a": 30834336
+    "arm64-v8a": 31380648
   },
   "minAndroidSdk": 26,
   "mandatory": false,
-  "publishedAt": "2026-12-29T05:31:41Z",
+  "publishedAt": "2026-12-29T06:30:36Z",
   "releaseNotes": [
-    "New minimalist matte-white origami Cat app icon on calm obsidian (plus inverted Warm Paper Light icon variant).",
-    "Zero hardcoded colors across Focus, Timer, Progress, Shield & Friction Sheet — Light/Dark & every Accent now propagate 100% live.",
-    "Duolingo-style mascot discipline: monumental Focus Goal Ring is the hero on Home, zero bouncing sticker, and removed pasted stickers from Graph, Progress & Lists.",
-    "Upgraded Progress to 24 crisp 1-hour bars (tap any hour), cleaned Study empty state (no duplicate + FAB), and fixed Warm Roast & Banking Pause polish."
+    "Restored the single original v3 Warm Paper smiling Cat app icon everywhere (zero broken shortcuts, no duplicate icon switcher).",
+    "Rebuilt Settings with live Search, Profile card (full name, Goal, Mood & focused hours), ONE unified Theme & Accent card, and 8 clean grouped sub-pages.",
+    "Removed every remaining hardcoded hex from the Widget Gallery and expanded theme-purity tests across v3 views, Settings & Gallery.",
+    "Upgraded all Starry Night widgets with an aurora ribbon, glow-halo multi-tier stars, 4-point sparkles, shooting star streak, luminous crescent moon, horizon ridge, and live Focus Energy %."
   ]
 }
