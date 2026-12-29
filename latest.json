@@ -1,26 +1,25 @@
 {
-  "versionName": "4.0.0",
-  "versionCode": 54,
-  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/4.0.0/Cortyx-4.0.0-universal.apk",
-  "sha256": "265a59afc7fbcc5ff82ae0f91ed33357982905a394f47d0b82121ae42082d97f",
-  "sizeBytes": 85018150,
+  "versionName": "4.1.0",
+  "versionCode": 55,
+  "apkUrl": "https://github.com/jiten-core/Cortyx-Releases/releases/download/4.1.0/Cortyx-4.1.0-universal.apk",
+  "sha256": "605619eeb49010ba46cdf9ca6b1cd51b478d96a6e0edd3c09b87a36be9fcae27",
+  "sizeBytes": 85168687,
   "abiUrls": {
-    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/4.0.0/Cortyx-4.0.0-arm64.apk"
+    "arm64-v8a": "https://github.com/jiten-core/Cortyx-Releases/releases/download/4.1.0/Cortyx-4.1.0-arm64.apk"
   },
   "abiSha256": {
-    "arm64-v8a": "76195885af19f6990eef62634249ba90f42c8bf2180c5fb1241f1be5a7881946"
+    "arm64-v8a": "f984808cd3a23bf4ba2e9969ad453940b355145855ae1072d57fa136149087b2"
   },
   "abiSizes": {
-    "arm64-v8a": 30667415
+    "arm64-v8a": 30834336
   },
   "minAndroidSdk": 26,
   "mandatory": false,
-  "publishedAt": "2026-12-28T20:38:12Z",
+  "publishedAt": "2026-12-29T05:31:41Z",
   "releaseNotes": [
-    "One unified Calm Paper Obsidian & Warm Paper Light theme across every screen — plus fixed Accent picker & unmistakable ON switches.",
-    "Animated walking/floating Cat with rotating Warm Roast speech bubbles, functional Focus Energy % Gem, and non-truncating full-name greeting.",
-    "Lazy-thumb Daily | Weekly Screen Time switch, exact rounded totals, cleaner rows, and 1-tap Progress access from every tab.",
-    "Honest Banking Pause sheet (1-tap Accessibility jump + 10m restore reminder + live self-check), dedicated Privacy & Permissions screen, and redesigned PIN Lock.",
-    "Warm Roast notification tone, accurate Inbox dates, clean markdown previews, Grammar & Tools Hub polish, and all 15 widgets synced to your live Accent & Energy %."
+    "New minimalist matte-white origami Cat app icon on calm obsidian (plus inverted Warm Paper Light icon variant).",
+    "Zero hardcoded colors across Focus, Timer, Progress, Shield & Friction Sheet — Light/Dark & every Accent now propagate 100% live.",
+    "Duolingo-style mascot discipline: monumental Focus Goal Ring is the hero on Home, zero bouncing sticker, and removed pasted stickers from Graph, Progress & Lists.",
+    "Upgraded Progress to 24 crisp 1-hour bars (tap any hour), cleaned Study empty state (no duplicate + FAB), and fixed Warm Roast & Banking Pause polish."
   ]
 }
